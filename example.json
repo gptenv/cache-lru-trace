@@ -1,0 +1,44 @@
+{
+  "request": {
+    "capacity_bytes": 10,
+    "requests": [
+      {
+        "key": "a",
+        "bytes": 4
+      },
+      {
+        "key": "b",
+        "bytes": 6
+      },
+      {
+        "key": "a",
+        "bytes": 4
+      },
+      {
+        "key": "c",
+        "bytes": 5
+      },
+      {
+        "key": "skip",
+        "bytes": 12
+      }
+    ]
+  },
+  "result": {
+    "hits": 1,
+    "misses": 4,
+    "hit_bytes": 4,
+    "requested_bytes": 31,
+    "evicted": [
+      "b"
+    ],
+    "bypassed": [
+      "skip"
+    ],
+    "ending_bytes": 9,
+    "least_to_most_recent": [
+      "a",
+      "c"
+    ]
+  }
+}
